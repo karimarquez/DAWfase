@@ -6,7 +6,8 @@ Aplicación web para explorar servicios de belleza, reservar citas y administrar
 
 - **Aplicación desplegada:** [fase2daw.netlify.app](https://fase2daw.netlify.app/)
 - **Repositorio:** [karimarquez/DAWfase](https://github.com/karimarquez/DAWfase)
-- **Video de presentación:** [Ver video](https://drive.google.com/file/d/1Sq5DNyHT3w6Usxcg9uzepX4wsvYYJkvs/view?usp=drivesdk)
+- **Video de presentación:** [Ver video]https://udbedu-my.sharepoint.com/:v:/g/personal/mo262840_alumno_udb_edu_sv/IQB0Mrq0ZqNqToeEWQVkyczZASXwbRvVhwvvLPskOxMDqhQ?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=tCwpJP
+
 - **Mockups y documento de diseño (Figma):** [Abrir material de diseño del equipo](https://udbedu-my.sharepoint.com/:w:/g/personal/mo262840_alumno_udb_edu_sv/IQCt9hcC0QGIQZXCSpE2GnjmAZqz6gOaOb5JT3NFSpH5e4I?e=X2fSjv)
 
 ## Funcionalidades
